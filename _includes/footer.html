@@ -1,9 +1,3 @@
-{% include base_path %}
-
 <div class="footer__inner">
-  <p>© {{ site.time | date: '%Y' }} Zhenye Gao</p>
-  <div class="footer__links">
-    <a href="{{ site.author.googlescholar }}">Scholar</a>
-    <a href="mailto:{{ site.author.email }}">Email</a>
-  </div>
+  <p>{{ site.title | escape }}</p>
 </div>

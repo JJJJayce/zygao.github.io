@@ -1,52 +1,68 @@
 ---
 layout: home
 permalink: /
-excerpt: "Algorithm Engineer at Tencent TEG, working on large models, Triton operator generation, NLP, and data mining."
+excerpt: "AI algorithm engineering focused on large language models, Triton kernel generation, and performance evaluation."
 author_profile: false
 redirect_from:
   - /about/
   - /about.html
 ---
 
-<header class="profile" id="about">
-  <img class="profile__avatar" src="{{ site.baseurl }}/images/github-avatar.png" alt="Zhenye Gao’s GitHub avatar">
-  <div class="profile__heading">
-    <p class="profile__eyebrow">Hello, I’m</p>
-    <h1>Zhenye Gao</h1>
-    <p class="profile__role">Algorithm Engineer<br>Tencent TEG</p>
+<section class="hero" aria-labelledby="intro-title">
+  <div class="hero-copy">
+    <h1 id="intro-title">AI Algorithm<br>Engineer<span>.</span></h1>
+    <p>I focus on how language models reason, how they run, and how to measure the trade-offs between quality and cost.</p>
+    <a class="primary-link" href="#research">Explore technical focus <span aria-hidden="true">↘</span></a>
   </div>
-  <p class="profile__intro">I am an Algorithm Engineer at Tencent TEG. I completed my graduate studies at the Information Hub of the Hong Kong University of Science and Technology (Guangzhou). My interests include large model algorithms, Triton operator generation, natural language processing, and data mining.</p>
-  <nav class="profile__links" aria-label="Profile links">
-    <a href="mailto:{{ site.author.email }}">Email</a>
-    <a href="{{ site.author.googlescholar }}" target="_blank" rel="noopener">Google Scholar</a>
-    <a href="https://www.hkust-gz.edu.cn/" target="_blank" rel="noopener">HKUST(GZ)</a>
-  </nav>
-</header>
 
-<section class="academic-section" id="research" aria-labelledby="research-heading">
-  <h2 id="research-heading">Research</h2>
-  <div class="academic-section__body">
-    <ul class="research-list">
-      <li><strong>Large Models</strong><span>Algorithms and systems for capable, efficient foundation models.</span></li>
-      <li><strong>Triton Operators</strong><span>Automated generation and optimization of high-performance GPU kernels.</span></li>
-      <li><strong>NLP</strong><span>Methods for language understanding, generation, and reasoning.</span></li>
-      <li><strong>Data Mining</strong><span>Learning useful structure and signals from complex data.</span></li>
-    </ul>
+  <figure class="kernel">
+    <figcaption>
+      <span class="kernel-title">Tiled matrix multiplication</span>
+      <span class="formula" aria-label="C equals A times B">C = A × B</span>
+    </figcaption>
+    <div class="matrix-equation" aria-hidden="true">
+      <div class="operand">
+        <div class="matrix matrix-a"></div>
+        <span>A / M × K</span>
+      </div>
+      <span class="operator">×</span>
+      <div class="operand">
+        <div class="matrix matrix-b"></div>
+        <span>B / K × N</span>
+      </div>
+      <span class="operator">→</span>
+      <div class="operand">
+        <div class="matrix matrix-c"></div>
+        <span>C / M × N</span>
+      </div>
+    </div>
+    <p>For each output tile, accumulate products of the corresponding input tiles along K.</p>
+  </figure>
+</section>
+
+<section id="research" class="section" aria-labelledby="focus-title">
+  <h2 id="focus-title">Technical focus</h2>
+  <div class="focus-grid">
+    <article class="focus-card">
+      <h3>Large language models</h3>
+      <p>Language understanding and reasoning, with attention to how inference choices affect output quality, latency, and memory use.</p>
+    </article>
+    <article class="focus-card">
+      <h3>Triton &amp; GPU kernels</h3>
+      <p>Automated kernel generation and optimization, including tiling, memory access, and performance across tensor shapes and data types.</p>
+    </article>
+    <article class="focus-card">
+      <h3>Data &amp; evaluation</h3>
+      <p>Data mining and task-specific evaluation to surface hard examples, characterize failure modes, and make model comparisons reproducible.</p>
+    </article>
   </div>
 </section>
 
-<section class="academic-section" id="publications" aria-labelledby="publications-heading">
-  <h2 id="publications-heading">Publications</h2>
-  <div class="academic-section__body">
-    <p>For the most up-to-date publication list and citation information, please visit my <a href="{{ site.author.googlescholar }}" target="_blank" rel="noopener">Google Scholar profile</a>.</p>
-    <p class="note">Selected publications will be added here as the site develops.</p>
-  </div>
-</section>
-
-<section class="academic-section" id="contact" aria-labelledby="contact-heading">
-  <h2 id="contact-heading">Contact</h2>
-  <div class="academic-section__body contact-line">
-    <strong>zgao428@connect.hkust-gz.edu.cn</strong>
-    <a href="mailto:{{ site.author.email }}">Send email</a>
-  </div>
+<section id="approach" class="section approach" aria-labelledby="approach-title">
+  <h2 id="approach-title">Engineering approach</h2>
+  <ol class="approach-list">
+    <li><strong>Set the baseline</strong><span>Fix the workload, hardware, and precision before comparing variants.</span></li>
+    <li><strong>Check correctness</strong><span>Compare against a reference and cover edge shapes and numerical tolerances.</span></li>
+    <li><strong>Measure the trade-offs</strong><span>Report task quality alongside latency, throughput, and peak memory where relevant.</span></li>
+  </ol>
 </section>
