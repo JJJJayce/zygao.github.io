@@ -9,16 +9,16 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default"
-title                    : "AI Algorithm Engineer"
+title                    : "Jayce"
 title_separator          : "-"
-name                     : "AI Engineering"
+name                     : "Jayce"
 description              : "AI algorithm engineering focused on large language models, Triton kernel generation, and performance evaluation."
 url                      : "https://jjjjayce.github.io"
 baseurl                  : "/zygao.github.io"
 repository               : "JJJJayce/zygao.github.io"
 
 author:
-  name: AI Engineering
+  name: Jayce
 
 # Publication Category - The following the list of publication categories and their headings
 publication_category:

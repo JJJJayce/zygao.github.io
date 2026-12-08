@@ -56,27 +56,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--link); outline-
 }
 
 .profile {
-  display: grid;
-  grid-template-columns: 156px minmax(0, 1fr);
-  gap: clamp(2rem, 5vw, 3.5rem);
-  align-items: start;
-  padding-bottom: 3.5rem;
+  padding-bottom: 2rem;
   border-bottom: 1px solid var(--line);
-}
-.profile__avatar {
-  display: block;
-  width: 156px;
-  height: 156px;
-  grid-row: 1 / span 3;
-  object-fit: cover;
-  border: 1px solid #d8d9dd;
-  border-radius: 8px;
-  background: #111;
-}
-.profile__eyebrow {
-  margin: 0 0 .35rem;
-  color: var(--muted);
-  font-size: .82rem;
 }
 .profile h1 {
   margin: 0;
@@ -88,22 +69,17 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--link); outline-
   line-height: 1.08;
 }
 .profile__role {
-  margin: .7rem 0 1.25rem;
+  margin: .6rem 0 0;
   color: #42454b;
   font-size: 1.02rem;
   line-height: 1.5;
 }
-.profile__intro { max-width: 610px; margin: 0 0 1.25rem; color: #3e4147; }
-.profile__links { display: flex; flex-wrap: wrap; gap: .45rem 1.15rem; margin: 0; }
-.profile__intro, .profile__links { grid-column: 2; }
-.profile__links a { font-size: .86rem; text-decoration: none; }
-.profile__links a:hover { text-decoration: underline; }
 
 .academic-section {
   display: grid;
   grid-template-columns: 155px minmax(0, 1fr);
   gap: clamp(2rem, 5vw, 3.5rem);
-  padding: 3.2rem 0;
+  padding: 2rem 0;
   border-bottom: 1px solid var(--line);
   scroll-margin-top: 82px;
 }
@@ -162,12 +138,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--link); outline-
   .masthead { height: 58px; }
   .masthead__inner-wrap { padding: .5rem 1rem; }
   .home { width: min(100% - 2rem, 880px); padding-top: 3rem; }
-  .profile { grid-template-columns: 100px minmax(0, 1fr); gap: 1.3rem; }
-  .profile__avatar { width: 100px; height: 100px; grid-row: auto; }
-  .profile__intro, .profile__links { grid-column: 1 / -1; }
   .profile h1 { font-size: 2.35rem; }
-  .profile__role { margin-bottom: 0; font-size: .9rem; }
-  .academic-section { grid-template-columns: 1fr; gap: 1rem; padding: 2.6rem 0; }
+  .academic-section { grid-template-columns: 1fr; gap: 1rem; padding: 1.75rem 0; }
   .research-list li { grid-template-columns: 1fr; gap: .25rem; }
   .footer__inner { flex-direction: column; gap: .6rem; }
 }
