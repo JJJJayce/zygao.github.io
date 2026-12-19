@@ -46,7 +46,7 @@ redirect_from:
 <section class="academic-section" id="contact" aria-labelledby="contact-heading">
   <h2 id="contact-heading">Contact</h2>
   <div class="academic-section__body contact-line">
-    <strong>zgao428@connect.hkust-gz.edu.cn</strong>
+    <strong>{{ site.author.email }}</strong>
     <a href="mailto:{{ site.author.email }}">Send email</a>
   </div>
 </section>
