@@ -15,7 +15,7 @@ redirect_from:
     <h1>Zhenye Gao (Jayce)</h1>
     <p class="profile__role">Algorithm Engineer<br>Tencent TEG</p>
   </div>
-  <p class="profile__intro">I am an Algorithm Engineer at Tencent TEG. I completed my graduate studies at the Information Hub of the Hong Kong University of Science and Technology (Guangzhou). My interests include large model algorithms, Triton operator generation, natural language processing, and data mining.</p>
+  <p class="profile__intro">I am an Algorithm Engineer at Tencent TEG. I received my master's degree from the Information Hub of the Hong Kong University of Science and Technology (Guangzhou), HKUST(GZ). My interests include large model algorithms, Triton operator generation, natural language processing, and data mining.</p>
   <nav class="profile__links" aria-label="Profile links">
     <a href="mailto:{{ site.author.email }}">Email</a>
     <a href="{{ site.author.googlescholar }}" target="_blank" rel="noopener">Google Scholar</a>
