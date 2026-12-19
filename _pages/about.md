@@ -9,7 +9,7 @@ redirect_from:
 ---
 
 <header class="profile" id="about">
-  <img class="profile__avatar" src="{{ site.baseurl }}/images/github-avatar.png" alt="Zhenye Gao’s GitHub avatar">
+  <img class="profile__avatar" src="{{ site.baseurl }}/images/profile-avatar.jpg" alt="Zhenye Gao’s avatar">
   <div class="profile__heading">
     <p class="profile__eyebrow">Hello, I’m</p>
     <h1>Zhenye Gao (Jayce)</h1>

@@ -22,7 +22,7 @@ repository               : "JJJJayce/zygao.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "github-avatar.png"
+  avatar           : "profile-avatar.jpg"
   name             : "Zhenye Gao"
   pronouns         : "he/him"  
   bio              : "Algorithm Engineer at Tencent TEG. Graduate of the Information Hub at the Hong Kong University of Science and Technology (Guangzhou)."
