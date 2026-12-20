@@ -9,9 +9,9 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default"
-title                    : "Zhenye Gao"
+title                    : "Jayce Gao"
 title_separator          : "-"
-name                     : &name "Zhenye Gao"
+name                     : &name "Jayce Gao"
 description              : &description "Algorithm Engineer at Tencent TEG, working on large models, efficient AI systems, and data intelligence."
 url                      : "https://jjjjayce.github.io"
 baseurl                  : "/zygao.github.io"
@@ -23,7 +23,7 @@ repository               : "JJJJayce/zygao.github.io"
 author:
   # Biographic information
   avatar           : "profile-avatar.jpg"
-  name             : "Zhenye Gao"
+  name             : "Jayce Gao"
   pronouns         : "he/him"  
   bio              : "Algorithm Engineer at Tencent TEG. Graduate of the Information Hub at the Hong Kong University of Science and Technology (Guangzhou)."
   location         : "Guangzhou, China"
