@@ -9,10 +9,10 @@ redirect_from:
 ---
 
 <header class="profile" id="about">
-  <img class="profile__avatar" src="{{ site.baseurl }}/images/profile-avatar.jpg" alt="Zhenye Gao’s avatar">
+  <img class="profile__avatar" src="{{ site.baseurl }}/images/profile-avatar.jpg" alt="Jayce Gao’s avatar">
   <div class="profile__heading">
     <p class="profile__eyebrow">Hello, I’m</p>
-    <h1>Zhenye Gao (Jayce)</h1>
+    <h1>Jayce Gao</h1>
     <p class="profile__role">Algorithm Engineer<br>Tencent TEG</p>
   </div>
   <p class="profile__intro">I am an Algorithm Engineer at Tencent TEG. I received my master's degree from the Information Hub of the Hong Kong University of Science and Technology (Guangzhou), HKUST(GZ). My interests include large model algorithms, Triton operator generation, natural language processing, and data mining.</p>
