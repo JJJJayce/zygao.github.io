@@ -1,4 +1,4 @@
-# Zhenye Gao (Jayce)
+# Jayce Gao
 
 [Personal website](https://jjjjayce.github.io/zygao.github.io/)
 
